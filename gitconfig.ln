@@ -163,3 +163,6 @@
 
 [init]
     templatedir = ~/.git_template
+
+[worktree]
+	useRelativePaths = true

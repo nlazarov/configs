@@ -18,3 +18,8 @@ AGENTS.md
 .yolo
 yolo-jail.jsonc
 .claude
+
+# hs tools
+.rivet
+.wharf
+tools.toml

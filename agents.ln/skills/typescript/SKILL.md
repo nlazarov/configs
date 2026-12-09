@@ -27,6 +27,7 @@ You are an expert in TypeScript development with deep knowledge for type safety 
 - Prefer interfaces for function parameters and return types
 - Use type aliases for data structures
 - Always avoid `any` type; create precise type definitions
+- Avoid type assertions with `!` unless absolutely necessary
 - Use functional components with TypeScript interfaces
 - Use `readonly` for immutable properties
 - Use `as const` for literal values

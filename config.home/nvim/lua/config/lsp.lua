@@ -71,7 +71,7 @@ vim.lsp.config('vimls', {
 vim.lsp.enable('lua_ls')
 vim.lsp.enable('oxfmt')
 vim.lsp.enable('oxlint')
-vim.lsp.enable('pyright')
+vim.lsp.enable('ty')
 vim.lsp.enable('tsc')
 vim.lsp.enable('vimls')
 

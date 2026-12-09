@@ -111,7 +111,14 @@ return {
   'mileszs/ack.vim',
   'brooth/far.vim',
   'chrisbra/csv.vim',
-  'vim-test/vim-test',
+  {
+    'vim-test/vim-test',
+    config = function()
+      vim.g['test#strategy'] = 'neovim'
+      vim.g['test#python#runner'] = 'pytest'
+      vim.g['test#neovim#term_position'] = 'vert botright 60'
+    end
+  },
 
   -- TypeScript
   'herringtondarkholme/yats.vim',
@@ -226,18 +233,23 @@ return {
       },
       {
         "<leader>gr",
-        "<CMD>Octo search review-requested:@me is:pr is:open review:required<CR>",
+        "<CMD>Octo pr search review-requested:@me is:open review:required<CR>",
         desc = "List PR Waiting My Review",
       },
       {
         "<leader>gR",
-        "<CMD>Octo search is:pr is:open -review:approved reviewed-by:@me<CR>",
+        "<CMD>Octo pr search is:open -review:approved reviewed-by:@me<CR>",
         desc = "List open PR reviewed by @me",
       },
       {
         "<leader>ga",
-        "<CMD>Octo search review-requested:@me is:pr is:open review:approved<CR>",
+        "<CMD>Octo pr search review-requested:@me is:open review:approved<CR>",
         desc = "List approved open PR reviewed by @me",
+      },
+      {
+        "<leader>gc",
+        "<CMD>Octo pr search is:closed<CR>",
+        desc = "List GitHub PullRequests",
       },
       {
         "<leader>gm",

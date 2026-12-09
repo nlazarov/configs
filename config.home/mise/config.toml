@@ -14,6 +14,7 @@ pnpm = { version = "latest", postinstall = "pnpm i -g neovim typescript oxlint o
 python = "latest"
 rg = "latest"
 tmux = "latest"
+ty = "latest"
 usage = "latest"
 uv = "latest"
 yazi = "latest"
