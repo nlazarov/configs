@@ -1,5 +1,8 @@
 # If you come from bash you might have to change your $PATH.
 # export PATH=$HOME/bin:/usr/local/bin:$PATH
+export PATH="$HOME/.local/bin:$PATH"
+# mise support
+[[ -n $(command -v mise) ]] && eval "$(mise activate $SHELL_NAME)"
 
 [[ -f "$HOME/.ownrc" ]] && source "$HOME/.ownrc"
 # Path to your oh-my-zsh installation.
